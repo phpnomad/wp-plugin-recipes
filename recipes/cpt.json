@@ -29,7 +29,7 @@
     "tags": ["wordpress", "cpt", "content"],
     "tradeoffs": "Produces one class plus a listener registration in AppInit. The CPT lives at the WordPress level only; consumers must use WP_Query and friends. If you want typed access later, scaffold a phpnomad/cpt-handler against the same post type slug.",
     "relatedPatterns": [
-        {"recipe": "phpnomad/cpt-handler", "relationship": "elevator-up-add-typed-handler"},
+        {"recipe": "phpnomad/cpt-handler", "relationship": "closer-to-core-add-typed-handler"},
         {"recipe": "phpnomad/cpt-datastore", "relationship": "full-stack-composite"},
         {"recipe": "phpnomad/taxonomy", "relationship": "often-paired"},
         {"recipe": "phpnomad/listener", "relationship": "general-form-of-this-pattern"}

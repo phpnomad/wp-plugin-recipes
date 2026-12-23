@@ -28,7 +28,7 @@
     "tags": ["wordpress", "option", "config"],
     "tradeoffs": "One class plus a listener registration. The option lives at the WordPress level only; consumers must use get_option/update_option.",
     "relatedPatterns": [
-        {"recipe": "phpnomad/option-provider", "relationship": "elevator-up-add-typed-accessor"},
+        {"recipe": "phpnomad/option-provider", "relationship": "closer-to-core-add-typed-accessor"},
         {"recipe": "phpnomad/setting", "relationship": "full-stack-composite"},
         {"recipe": "phpnomad/listener", "relationship": "general-form-of-this-pattern"}
     ],

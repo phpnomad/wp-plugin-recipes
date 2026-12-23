@@ -28,7 +28,7 @@
     "tags": ["wordpress", "taxonomy", "content"],
     "tradeoffs": "Produces one class plus a listener registration. The taxonomy lives at the WordPress level only; consumers must use get_terms and friends.",
     "relatedPatterns": [
-        {"recipe": "phpnomad/taxonomy-handler", "relationship": "elevator-up-add-typed-handler"},
+        {"recipe": "phpnomad/taxonomy-handler", "relationship": "closer-to-core-add-typed-handler"},
         {"recipe": "phpnomad/taxonomy-datastore", "relationship": "full-stack-composite"},
         {"recipe": "phpnomad/cpt", "relationship": "often-paired"},
         {"recipe": "phpnomad/listener", "relationship": "general-form-of-this-pattern"}

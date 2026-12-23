@@ -26,7 +26,7 @@
     "tags": ["wordpress", "meta", "post-meta"],
     "tradeoffs": "One class plus a listener registration. The meta lives at the WordPress level only; consumers must use get_post_meta/update_post_meta.",
     "relatedPatterns": [
-        {"recipe": "phpnomad/meta-provider", "relationship": "elevator-up-add-typed-accessor"},
+        {"recipe": "phpnomad/meta-provider", "relationship": "closer-to-core-add-typed-accessor"},
         {"recipe": "phpnomad/attribute", "relationship": "full-stack-composite"},
         {"recipe": "phpnomad/cpt", "relationship": "often-paired-with-the-post-type-registrar"}
     ],
